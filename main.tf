@@ -1,5 +1,5 @@
 resource "azuread_user" "employee" {
-    user_principle_name= var.user_principle_name
+    user_principal_name= var.user_principal_name
     display_name= var.display_name
     mail_nickname= var.mail_nickname
     password=var.user_password
