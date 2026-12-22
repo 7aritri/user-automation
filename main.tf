@@ -4,4 +4,5 @@ resource "azuread_user" "employee" {
     mail_nickname= var.mail_nickname
     password=var.user_password
     force_password_change= true
+    account_enabled= true
 }
