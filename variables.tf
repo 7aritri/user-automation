@@ -1,4 +1,4 @@
-variable "user_principle_name" {
+variable "user_principal_name" {
     type = string
 }
 variable "display_name" {
